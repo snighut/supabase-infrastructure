@@ -1,0 +1,14 @@
+# Production values for Supabase Helm chart
+# Copy and adjust sensitive/production-specific settings here
+
+# Example:
+# postgresql:
+#   enabled: false
+#   external:
+#     host: <your-prod-db-host>
+#     port: 5432
+#     user: <your-prod-db-user>
+#     password: <your-prod-db-password>
+#     database: <your-prod-db-name>
+
+# Add other production overrides as needed
