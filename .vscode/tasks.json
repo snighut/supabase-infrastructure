@@ -1,0 +1,15 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Run Supabase Helm Local",
+      "type": "shell",
+      "command": "helm upgrade --install supabase . -f values.yaml -f secrets.yaml --namespace supabase-local",
+    //   "command": "helm upgrade --install supabase . -f values.yaml -f secrets.yaml --namespace supabase-local --create-namespace",
+      "options": {
+        "cwd": "${workspaceFolder}/charts/supabase"
+      },
+      "problemMatcher": []
+    }
+  ]
+}

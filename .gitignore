@@ -1,0 +1,28 @@
+\n# Supabase secrets\ncharts/supabase/secrets.yaml
+\n# Supabase secrets
+charts/supabase/secrets.yaml
+
+
+
+# Ignore analytics schema SQL
+charts/supabase/logflare_analytics_schema.sql
+
+# Ignore CI example config with secrets
+charts/supabase/ci/example.yaml
+
+
+
+# Added by ggshield
+.cache_ggshield
+
+# Added by ggshield
+.cache_ggshield
+
+# Added by ggshield
+.cache_ggshield
+
+# Added by ggshield
+.cache_ggshield
+
+# Added by ggshield
+.cache_ggshield
