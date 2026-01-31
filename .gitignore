@@ -2,6 +2,9 @@
 \n# Supabase secrets
 charts/supabase/secrets.yaml
 
+# Ignore Helm rendered output
+charts/supabase/rendered.yaml
+
 
 
 # Ignore analytics schema SQL

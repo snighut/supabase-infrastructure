@@ -924,12 +924,12 @@ kong:
     name: ""
 
   nameOverride: ""
-  livenessProbe:
-    tcpSocket:
-      port: 8000
-  readinessProbe:
-    tcpSocket:
-      port: 8000
+  # livenessProbe:
+  #   tcpSocket:
+  #     port: 8000
+  # readinessProbe:
+  #   tcpSocket:
+  #     port: 8000
   podAnnotations: {}
   podSecurityContext: {}
   securityContext: {}
